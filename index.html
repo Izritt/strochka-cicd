@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Строчка — учебный сайт вводного курса программирования на Python.">
+  <title>Строчка — программирование с нуля</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="header wrap">
+    <a class="brand" href="#main"><span aria-hidden="true">&gt;_</span> Строчка</a>
+    <nav aria-label="Основная навигация">
+      <a href="#program">Программа</a>
+      <a href="#lesson">Первый урок</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="intro-title">
+      <div class="intro">
+        <p class="release">Версия 1.0 · Первый выпуск</p>
+        <h1 id="intro-title">Начни с одной <em>строчки.</em></h1>
+        <p class="summary">Вводный курс Python для тех, кто впервые открывает редактор кода. От команды <code>print()</code> до первой самостоятельной программы.</p>
+        <a class="button" href="#lesson">Открыть первый урок <span aria-hidden="true">↗</span></a>
+      </div>
+      <figure class="editor" aria-label="Пример программы на Python">
+        <figcaption><span class="editor-lights" aria-hidden="true">● ● ●</span><span>hello.py</span></figcaption>
+        <pre><code><span class="comment"># Первая программа</span>
+<span class="function">print</span>(<span class="string">"Привет, мир!"</span>)</code></pre>
+        <div class="output"><span aria-hidden="true">$</span> Привет, мир!</div>
+      </figure>
+    </section>
+
+    <section class="program wrap" id="program" aria-labelledby="program-title">
+      <h2 id="program-title">Программа курса</h2>
+      <ol class="modules">
+        <li><h3>Первая программа</h3><p>Редактор, запуск файла, вывод текста, переменные.</p></li>
+        <li><h3>Условия и циклы</h3><p>Научимся принимать решения и повторять действия.</p></li>
+        <li><h3>Мини-проект</h3><p>Напишем консольную игру «Угадай число».</p></li>
+      </ol>
+    </section>
+
+    <section class="lesson wrap" id="lesson" aria-labelledby="lesson-title">
+      <h2 id="lesson-title">Первый урок</h2>
+      <p>Создай файл <code>hello.py</code> и добавь строку <code>print("Привет, мир!")</code>. Запусти файл командой <code>python3 hello.py</code> и замени приветствие на своё.</p>
+      <details>
+        <summary>Что должно появиться в консоли?</summary>
+        <p>Python выведет текст между кавычками. Сами кавычки на экране не появятся.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="footer wrap">Строчка · Учебный проект по информатике</footer>
+</body>
+</html>
